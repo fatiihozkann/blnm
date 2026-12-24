@@ -4,6 +4,7 @@ type: software
 title: "BLNM: Inclusion Bayes Factors for Conditional Independence in Latent Network Modeling"
 version: 1.0.0
 date-released: 2026-09-29
+doi: 10.5281/zenodo.25590575
 license: MIT
 repository-code: "https://github.com/fatiihozkann/blnm"
 url: "https://osf.io/p7r2m"
