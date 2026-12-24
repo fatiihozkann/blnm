@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "BLNM: Inclusion Bayes Factors for Conditional Independence in Latent Network Modeling"
+version: 1.0.0
+date-released: 2026-09-29
+license: MIT
+repository-code: "https://github.com/fatiihozkann/blnm"
+url: "https://osf.io/p7r2m"
+authors:
+  - family-names: "Ozkan"
+    given-names: "Fatih"
+    orcid: "https://orcid.org/0000-0002-0762-1091"
+    affiliation: "University of Houston"
+keywords:
+  - psychometrics
+  - Bayesian latent network modeling
+  - Bayes factors
+  - network psychometrics
+  - R
