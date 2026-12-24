@@ -1,5 +1,7 @@
 # Bayes Factors for Conditional Independence in Latent Network Modeling (BLNM)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25590575.svg)](https://doi.org/10.5281/zenodo.25590575) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
+
 R code for the paper *Inclusion Bayes factors for conditional independence in latent network modeling* by Fatih Ozkan (University of Houston).
 
 OSF project: <https://osf.io/p7r2m>
